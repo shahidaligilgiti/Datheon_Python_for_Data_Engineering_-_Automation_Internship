@@ -1,0 +1,3 @@
+2026-12-02 15:58:17,971 [INFO] Loaded 120 raw rows from /home/bard/Datheon_Python_for_Data_Engineering_&_Automation_Internship/task1_web_scraper/scraped_data.csv
+2026-12-02 15:58:17,987 [INFO] Removed 0 duplicate records
+2026-12-02 15:58:17,997 [INFO] Saved 120 clean records to cleaned_data.csv
