@@ -1,0 +1,1082 @@
+[
+  {
+    "title": "Applied Data Engineering Vol. 001",
+    "price_raw": "$12.93",
+    "availability": "In stock",
+    "rating": "Two",
+    "scraped_date": "2026-09-02",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-001/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-1.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 002",
+    "price_raw": "€13.36",
+    "availability": "In stock",
+    "rating": "Three",
+    "scraped_date": "2026-09-03",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-002/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-1.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 003",
+    "price_raw": "£13.79",
+    "availability": "In stock",
+    "rating": "Four",
+    "scraped_date": "2026-09-04",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-003/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-1.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 004",
+    "price_raw": "$14.22",
+    "availability": "In stock",
+    "rating": "Five",
+    "scraped_date": "2026-09-05",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-004/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-1.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 005",
+    "price_raw": "€14.65",
+    "availability": "In stock",
+    "rating": "One",
+    "scraped_date": "2026-09-06",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-005/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-1.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 006",
+    "price_raw": "£15.08",
+    "availability": "In stock",
+    "rating": "Two",
+    "scraped_date": "2026-09-07",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-006/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-1.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 007",
+    "price_raw": "$15.51",
+    "availability": "In stock",
+    "rating": "Three",
+    "scraped_date": "2026-09-08",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-007/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-1.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 008",
+    "price_raw": "€15.94",
+    "availability": "In stock",
+    "rating": "Four",
+    "scraped_date": "2026-09-09",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-008/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-1.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 009",
+    "price_raw": "£16.37",
+    "availability": "Low stock",
+    "rating": "Five",
+    "scraped_date": "2026-09-10",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-009/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-1.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 010",
+    "price_raw": "$16.80",
+    "availability": "In stock",
+    "rating": "One",
+    "scraped_date": "2026-09-11",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-010/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-1.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 011",
+    "price_raw": "€17.23",
+    "availability": "In stock",
+    "rating": "Two",
+    "scraped_date": "2026-09-12",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-011/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-1.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 012",
+    "price_raw": "£17.66",
+    "availability": "In stock",
+    "rating": "Three",
+    "scraped_date": "2026-09-13",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-012/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-1.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 013",
+    "price_raw": "$18.09",
+    "availability": "In stock",
+    "rating": "Four",
+    "scraped_date": "2026-09-14",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-013/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-1.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 014",
+    "price_raw": "€18.52",
+    "availability": "In stock",
+    "rating": "Five",
+    "scraped_date": "2026-09-15",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-014/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-1.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 015",
+    "price_raw": "£18.95",
+    "availability": "In stock",
+    "rating": "One",
+    "scraped_date": "2026-09-16",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-015/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-1.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 016",
+    "price_raw": "$19.38",
+    "availability": "In stock",
+    "rating": "Two",
+    "scraped_date": "2026-09-17",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-016/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-1.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 017",
+    "price_raw": "€19.81",
+    "availability": "In stock",
+    "rating": "Three",
+    "scraped_date": "2026-09-18",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-017/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-1.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 018",
+    "price_raw": "£20.24",
+    "availability": "Low stock",
+    "rating": "Four",
+    "scraped_date": "2026-09-19",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-018/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-1.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 019",
+    "price_raw": "$20.67",
+    "availability": "In stock",
+    "rating": "Five",
+    "scraped_date": "2026-09-20",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-019/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-1.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 020",
+    "price_raw": "€21.10",
+    "availability": "In stock",
+    "rating": "One",
+    "scraped_date": "2026-09-21",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-020/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-1.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 021",
+    "price_raw": "£21.53",
+    "availability": "In stock",
+    "rating": "Two",
+    "scraped_date": "2026-09-22",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-021/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-2.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 022",
+    "price_raw": "$21.96",
+    "availability": "In stock",
+    "rating": "Three",
+    "scraped_date": "2026-09-23",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-022/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-2.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 023",
+    "price_raw": "€22.39",
+    "availability": "In stock",
+    "rating": "Four",
+    "scraped_date": "2026-09-24",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-023/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-2.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 024",
+    "price_raw": "£22.82",
+    "availability": "In stock",
+    "rating": "Five",
+    "scraped_date": "2026-09-25",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-024/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-2.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 025",
+    "price_raw": "$23.25",
+    "availability": "In stock",
+    "rating": "One",
+    "scraped_date": "2026-09-26",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-025/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-2.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 026",
+    "price_raw": "€23.68",
+    "availability": "In stock",
+    "rating": "Two",
+    "scraped_date": "2026-09-27",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-026/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-2.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 027",
+    "price_raw": "£24.11",
+    "availability": "Low stock",
+    "rating": "Three",
+    "scraped_date": "2026-09-28",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-027/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-2.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 028",
+    "price_raw": "$24.54",
+    "availability": "In stock",
+    "rating": "Four",
+    "scraped_date": "2026-09-29",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-028/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-2.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 029",
+    "price_raw": "€24.97",
+    "availability": "In stock",
+    "rating": "Five",
+    "scraped_date": "2026-09-30",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-029/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-2.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 030",
+    "price_raw": "£25.40",
+    "availability": "In stock",
+    "rating": "One",
+    "scraped_date": "2026-10-01",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-030/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-2.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 031",
+    "price_raw": "$25.83",
+    "availability": "In stock",
+    "rating": "Two",
+    "scraped_date": "2026-10-02",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-031/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-2.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 032",
+    "price_raw": "€26.26",
+    "availability": "In stock",
+    "rating": "Three",
+    "scraped_date": "2026-10-03",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-032/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-2.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 033",
+    "price_raw": "£26.69",
+    "availability": "In stock",
+    "rating": "Four",
+    "scraped_date": "2026-10-04",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-033/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-2.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 034",
+    "price_raw": "$27.12",
+    "availability": "In stock",
+    "rating": "Five",
+    "scraped_date": "2026-10-05",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-034/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-2.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 035",
+    "price_raw": "€27.55",
+    "availability": "In stock",
+    "rating": "One",
+    "scraped_date": "2026-10-06",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-035/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-2.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 036",
+    "price_raw": "£27.98",
+    "availability": "Low stock",
+    "rating": "Two",
+    "scraped_date": "2026-10-07",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-036/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-2.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 037",
+    "price_raw": "$28.41",
+    "availability": "In stock",
+    "rating": "Three",
+    "scraped_date": "2026-10-08",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-037/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-2.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 038",
+    "price_raw": "€28.84",
+    "availability": "In stock",
+    "rating": "Four",
+    "scraped_date": "2026-10-09",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-038/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-2.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 039",
+    "price_raw": "£29.27",
+    "availability": "In stock",
+    "rating": "Five",
+    "scraped_date": "2026-10-10",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-039/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-2.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 040",
+    "price_raw": "$29.70",
+    "availability": "In stock",
+    "rating": "One",
+    "scraped_date": "2026-10-11",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-040/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-2.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 041",
+    "price_raw": "€30.13",
+    "availability": "In stock",
+    "rating": "Two",
+    "scraped_date": "2026-10-12",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-041/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-3.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 042",
+    "price_raw": "£30.56",
+    "availability": "In stock",
+    "rating": "Three",
+    "scraped_date": "2026-10-13",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-042/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-3.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 043",
+    "price_raw": "$30.99",
+    "availability": "In stock",
+    "rating": "Four",
+    "scraped_date": "2026-10-14",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-043/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-3.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 044",
+    "price_raw": "€31.42",
+    "availability": "In stock",
+    "rating": "Five",
+    "scraped_date": "2026-10-15",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-044/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-3.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 045",
+    "price_raw": "£31.85",
+    "availability": "Low stock",
+    "rating": "One",
+    "scraped_date": "2026-10-16",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-045/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-3.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 046",
+    "price_raw": "$32.28",
+    "availability": "In stock",
+    "rating": "Two",
+    "scraped_date": "2026-10-17",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-046/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-3.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 047",
+    "price_raw": "€32.71",
+    "availability": "In stock",
+    "rating": "Three",
+    "scraped_date": "2026-10-18",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-047/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-3.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 048",
+    "price_raw": "£33.14",
+    "availability": "In stock",
+    "rating": "Four",
+    "scraped_date": "2026-10-19",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-048/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-3.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 049",
+    "price_raw": "$33.57",
+    "availability": "In stock",
+    "rating": "Five",
+    "scraped_date": "2026-10-20",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-049/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-3.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 050",
+    "price_raw": "€34.00",
+    "availability": "In stock",
+    "rating": "One",
+    "scraped_date": "2026-10-21",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-050/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-3.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 051",
+    "price_raw": "£34.43",
+    "availability": "In stock",
+    "rating": "Two",
+    "scraped_date": "2026-10-22",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-051/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-3.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 052",
+    "price_raw": "$34.86",
+    "availability": "In stock",
+    "rating": "Three",
+    "scraped_date": "2026-10-23",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-052/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-3.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 053",
+    "price_raw": "€35.29",
+    "availability": "In stock",
+    "rating": "Four",
+    "scraped_date": "2026-10-24",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-053/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-3.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 054",
+    "price_raw": "£35.72",
+    "availability": "Low stock",
+    "rating": "Five",
+    "scraped_date": "2026-10-25",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-054/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-3.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 055",
+    "price_raw": "$36.15",
+    "availability": "In stock",
+    "rating": "One",
+    "scraped_date": "2026-10-26",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-055/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-3.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 056",
+    "price_raw": "€36.58",
+    "availability": "In stock",
+    "rating": "Two",
+    "scraped_date": "2026-10-27",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-056/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-3.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 057",
+    "price_raw": "£37.01",
+    "availability": "In stock",
+    "rating": "Three",
+    "scraped_date": "2026-10-28",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-057/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-3.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 058",
+    "price_raw": "$37.44",
+    "availability": "In stock",
+    "rating": "Four",
+    "scraped_date": "2026-10-29",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-058/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-3.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 059",
+    "price_raw": "€37.87",
+    "availability": "In stock",
+    "rating": "Five",
+    "scraped_date": "2026-10-30",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-059/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-3.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 060",
+    "price_raw": "£38.30",
+    "availability": "In stock",
+    "rating": "One",
+    "scraped_date": "2026-10-31",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-060/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-3.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 061",
+    "price_raw": "$38.73",
+    "availability": "In stock",
+    "rating": "Two",
+    "scraped_date": "2026-11-01",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-061/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-4.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 062",
+    "price_raw": "€39.16",
+    "availability": "In stock",
+    "rating": "Three",
+    "scraped_date": "2026-11-02",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-062/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-4.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 063",
+    "price_raw": "£39.59",
+    "availability": "Low stock",
+    "rating": "Four",
+    "scraped_date": "2026-11-03",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-063/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-4.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 064",
+    "price_raw": "$40.02",
+    "availability": "In stock",
+    "rating": "Five",
+    "scraped_date": "2026-11-04",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-064/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-4.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 065",
+    "price_raw": "€40.45",
+    "availability": "In stock",
+    "rating": "One",
+    "scraped_date": "2026-11-05",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-065/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-4.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 066",
+    "price_raw": "£40.88",
+    "availability": "In stock",
+    "rating": "Two",
+    "scraped_date": "2026-11-06",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-066/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-4.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 067",
+    "price_raw": "$41.31",
+    "availability": "In stock",
+    "rating": "Three",
+    "scraped_date": "2026-11-07",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-067/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-4.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 068",
+    "price_raw": "€41.74",
+    "availability": "In stock",
+    "rating": "Four",
+    "scraped_date": "2026-11-08",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-068/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-4.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 069",
+    "price_raw": "£42.17",
+    "availability": "In stock",
+    "rating": "Five",
+    "scraped_date": "2026-11-09",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-069/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-4.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 070",
+    "price_raw": "$42.60",
+    "availability": "In stock",
+    "rating": "One",
+    "scraped_date": "2026-11-10",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-070/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-4.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 071",
+    "price_raw": "€43.03",
+    "availability": "In stock",
+    "rating": "Two",
+    "scraped_date": "2026-11-11",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-071/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-4.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 072",
+    "price_raw": "£43.46",
+    "availability": "Low stock",
+    "rating": "Three",
+    "scraped_date": "2026-11-12",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-072/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-4.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 073",
+    "price_raw": "$43.89",
+    "availability": "In stock",
+    "rating": "Four",
+    "scraped_date": "2026-11-13",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-073/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-4.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 074",
+    "price_raw": "€44.32",
+    "availability": "In stock",
+    "rating": "Five",
+    "scraped_date": "2026-11-14",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-074/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-4.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 075",
+    "price_raw": "£44.75",
+    "availability": "In stock",
+    "rating": "One",
+    "scraped_date": "2026-11-15",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-075/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-4.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 076",
+    "price_raw": "$45.18",
+    "availability": "In stock",
+    "rating": "Two",
+    "scraped_date": "2026-11-16",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-076/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-4.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 077",
+    "price_raw": "€45.61",
+    "availability": "In stock",
+    "rating": "Three",
+    "scraped_date": "2026-11-17",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-077/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-4.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 078",
+    "price_raw": "£46.04",
+    "availability": "In stock",
+    "rating": "Four",
+    "scraped_date": "2026-11-18",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-078/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-4.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 079",
+    "price_raw": "$46.47",
+    "availability": "In stock",
+    "rating": "Five",
+    "scraped_date": "2026-11-19",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-079/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-4.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 080",
+    "price_raw": "€46.90",
+    "availability": "In stock",
+    "rating": "One",
+    "scraped_date": "2026-11-20",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-080/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-4.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 081",
+    "price_raw": "£47.33",
+    "availability": "Low stock",
+    "rating": "Two",
+    "scraped_date": "2026-11-21",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-081/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-5.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 082",
+    "price_raw": "$47.76",
+    "availability": "In stock",
+    "rating": "Three",
+    "scraped_date": "2026-11-22",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-082/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-5.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 083",
+    "price_raw": "€48.19",
+    "availability": "In stock",
+    "rating": "Four",
+    "scraped_date": "2026-11-23",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-083/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-5.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 084",
+    "price_raw": "£48.62",
+    "availability": "In stock",
+    "rating": "Five",
+    "scraped_date": "2026-11-24",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-084/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-5.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 085",
+    "price_raw": "$49.05",
+    "availability": "In stock",
+    "rating": "One",
+    "scraped_date": "2026-11-25",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-085/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-5.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 086",
+    "price_raw": "€49.48",
+    "availability": "In stock",
+    "rating": "Two",
+    "scraped_date": "2026-11-26",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-086/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-5.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 087",
+    "price_raw": "£49.91",
+    "availability": "In stock",
+    "rating": "Three",
+    "scraped_date": "2026-11-27",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-087/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-5.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 088",
+    "price_raw": "$50.34",
+    "availability": "In stock",
+    "rating": "Four",
+    "scraped_date": "2026-11-28",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-088/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-5.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 089",
+    "price_raw": "€50.77",
+    "availability": "In stock",
+    "rating": "Five",
+    "scraped_date": "2026-11-29",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-089/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-5.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 090",
+    "price_raw": "£51.20",
+    "availability": "Low stock",
+    "rating": "One",
+    "scraped_date": "2026-09-01",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-090/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-5.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 091",
+    "price_raw": "$51.63",
+    "availability": "In stock",
+    "rating": "Two",
+    "scraped_date": "2026-09-02",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-091/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-5.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 092",
+    "price_raw": "€52.06",
+    "availability": "In stock",
+    "rating": "Three",
+    "scraped_date": "2026-09-03",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-092/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-5.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 093",
+    "price_raw": "£52.49",
+    "availability": "In stock",
+    "rating": "Four",
+    "scraped_date": "2026-09-04",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-093/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-5.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 094",
+    "price_raw": "$52.92",
+    "availability": "In stock",
+    "rating": "Five",
+    "scraped_date": "2026-09-05",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-094/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-5.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 095",
+    "price_raw": "€53.35",
+    "availability": "In stock",
+    "rating": "One",
+    "scraped_date": "2026-09-06",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-095/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-5.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 096",
+    "price_raw": "£53.78",
+    "availability": "In stock",
+    "rating": "Two",
+    "scraped_date": "2026-09-07",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-096/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-5.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 097",
+    "price_raw": "$54.21",
+    "availability": "In stock",
+    "rating": "Three",
+    "scraped_date": "2026-09-08",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-097/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-5.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 098",
+    "price_raw": "€54.64",
+    "availability": "In stock",
+    "rating": "Four",
+    "scraped_date": "2026-09-09",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-098/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-5.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 099",
+    "price_raw": "£55.07",
+    "availability": "Low stock",
+    "rating": "Five",
+    "scraped_date": "2026-09-10",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-099/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-5.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 100",
+    "price_raw": "$55.50",
+    "availability": "In stock",
+    "rating": "One",
+    "scraped_date": "2026-09-11",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-100/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-5.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 101",
+    "price_raw": "€55.93",
+    "availability": "In stock",
+    "rating": "Two",
+    "scraped_date": "2026-09-12",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-101/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-6.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 102",
+    "price_raw": "£56.36",
+    "availability": "In stock",
+    "rating": "Three",
+    "scraped_date": "2026-09-13",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-102/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-6.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 103",
+    "price_raw": "$56.79",
+    "availability": "In stock",
+    "rating": "Four",
+    "scraped_date": "2026-09-14",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-103/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-6.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 104",
+    "price_raw": "€57.22",
+    "availability": "In stock",
+    "rating": "Five",
+    "scraped_date": "2026-09-15",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-104/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-6.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 105",
+    "price_raw": "£12.65",
+    "availability": "In stock",
+    "rating": "One",
+    "scraped_date": "2026-09-16",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-105/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-6.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 106",
+    "price_raw": "$13.08",
+    "availability": "In stock",
+    "rating": "Two",
+    "scraped_date": "2026-09-17",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-106/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-6.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 107",
+    "price_raw": "€13.51",
+    "availability": "In stock",
+    "rating": "Three",
+    "scraped_date": "2026-09-18",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-107/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-6.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 108",
+    "price_raw": "£13.94",
+    "availability": "Low stock",
+    "rating": "Four",
+    "scraped_date": "2026-09-19",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-108/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-6.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 109",
+    "price_raw": "$14.37",
+    "availability": "In stock",
+    "rating": "Five",
+    "scraped_date": "2026-09-20",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-109/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-6.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 110",
+    "price_raw": "€14.80",
+    "availability": "In stock",
+    "rating": "One",
+    "scraped_date": "2026-09-21",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-110/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-6.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 111",
+    "price_raw": "£15.23",
+    "availability": "In stock",
+    "rating": "Two",
+    "scraped_date": "2026-09-22",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-111/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-6.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 112",
+    "price_raw": "$15.66",
+    "availability": "In stock",
+    "rating": "Three",
+    "scraped_date": "2026-09-23",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-112/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-6.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 113",
+    "price_raw": "€16.09",
+    "availability": "In stock",
+    "rating": "Four",
+    "scraped_date": "2026-09-24",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-113/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-6.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 114",
+    "price_raw": "£16.52",
+    "availability": "In stock",
+    "rating": "Five",
+    "scraped_date": "2026-09-25",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-114/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-6.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 115",
+    "price_raw": "$16.95",
+    "availability": "In stock",
+    "rating": "One",
+    "scraped_date": "2026-09-26",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-115/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-6.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 116",
+    "price_raw": "€17.38",
+    "availability": "In stock",
+    "rating": "Two",
+    "scraped_date": "2026-09-27",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-116/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-6.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 117",
+    "price_raw": "£17.81",
+    "availability": "Low stock",
+    "rating": "Three",
+    "scraped_date": "2026-09-28",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-117/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-6.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 118",
+    "price_raw": "$18.24",
+    "availability": "In stock",
+    "rating": "Four",
+    "scraped_date": "2026-09-29",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-118/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-6.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 119",
+    "price_raw": "€18.67",
+    "availability": "In stock",
+    "rating": "Five",
+    "scraped_date": "2026-09-30",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-119/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-6.html"
+  },
+  {
+    "title": "Applied Data Engineering Vol. 120",
+    "price_raw": "£19.10",
+    "availability": "In stock",
+    "rating": "One",
+    "scraped_date": "2026-10-01",
+    "product_url": "https://books.toscrape.com/catalogue/applied-data-engineering-120/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-6.html"
+  }
+]
